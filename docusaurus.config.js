@@ -91,11 +91,11 @@ const config = {
         items: [
           {
             type: 'docSidebar',
-            sidebarId: 'tutorialSidebar',
+            sidebarId: 'sidebar',
             position: 'left',
-            label: 'Tutorial',
+            label: 'Lore',
           },
-          {to: '/blog', label: 'Blog', position: 'left'},
+          {to: '/blog', label: 'Chronicle', position: 'left'},
           {
             href: 'https://github.com/dungeon-dad/dungeon-dad.github.io',
             label: 'GitHub',
