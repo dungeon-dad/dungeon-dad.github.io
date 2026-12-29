@@ -12,7 +12,7 @@ import {themes as prismThemes} from 'prism-react-renderer';
 const config = {
   title: 'Jaylord\'s Lair',
   tagline: 'Always bet on skeletons.',
-  favicon: 'img/favicon.ico',
+  favicon: 'img/all-seeing-die.png',
 
   // Future flags, see https://docusaurus.io/docs/api/docusaurus-config#future
   future: {
@@ -87,7 +87,7 @@ const config = {
         title: 'Game World',
         logo: {
           alt: 'My Site Logo',
-          src: 'img/logo.svg',
+          src: 'img/all-seeing-die.png',
         },
         items: [
           {
