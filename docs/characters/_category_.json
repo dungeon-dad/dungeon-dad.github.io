@@ -1,0 +1,8 @@
+{
+  "label": "Dramatis Personae",
+  "position": 2,
+  "link": {
+    "type": "generated-index",
+    "description": "What's a circus without the clowns?"
+  }
+}
